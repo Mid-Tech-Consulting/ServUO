@@ -54,7 +54,7 @@ namespace Server.Multis
 
         #endregion
 
-        public const bool DecayEnabled = true;
+        public static bool DecayEnabled { get; } = Config.Get("Housing.DecayEnabled", true);
 
         public static void Decay_OnTick()
         {
